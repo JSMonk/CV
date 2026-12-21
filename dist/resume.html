@@ -7,73 +7,62 @@
 <body>
 <div id="resume">
 <h1>Artem Kobzar</h1>
-<ul>
-<li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#97;&#46;&#107;&#111;&#98;&#122;&#97;&#114;&#46;&#110;&#108;&#116;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#97;&#46;&#107;&#111;&#98;&#122;&#97;&#114;&#46;&#110;&#108;&#116;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></li>
-<li><a href="https://github.com/JSMonk">GitHub</a></li>
-<li><a href="https://www.linkedin.com/in/artem-kobzar-b63576153/">LinkedIn</a></li>
-<li>Amsterdam, The Netherlands</li>
+<ul class="horizontal-list">
+    <li>Amsterdam, The Netherlands</li>
+    <li><a href="mailto:a.kobzar.nlt@gmail.com">a.kobzar.nlt@gmail.com</a></li>
+    <li><a href="https://github.com/JSMonk">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/artem-kobzar-b63576153/">LinkedIn</a></li>
 </ul>
+
+<p>Software engineer with 10+ years of experience building software, from full-stack applications and platforms to developer tools, compilers, and programming language infrastructure. Experienced in technical leadership, product strategy, open standards development, and building developer communities.</p>
 <h2>Recent Employment</h2>
-<p>In the industry since <b>2016</b></p>
-<h3><span>Senior Software Engineer <a href="https://www.jetbrains.com/">JetBrains</a></span> <span>Aug 2021 &ndash; Today</span></h3>
+<h3>Team Lead / Senior Software Engineer, <a href="https://www.jetbrains.com/">JetBrains</a> | Aug 2021 – Present</h3>
+<p><em>Stack: Kotlin, Java, JavaScript/TypeScript, WebAssembly</em></p>
 <ul>
-<li>Designed and implemented compilation of Kotlin using modern ECMAScript features: modules, classes, generators</li>
-<li>Designed and implemented file-to-file compilation for Kotlin-to-JS compiler (including an incremental compilation)</li>
-<li>Improved existing interop between Kotlin and JS/TS (collections interop, nominal interfaces, type-safe JS objects)</li>
-<li>Implemented TypeScript definitions generating for Kotlin-to-Wasm compiler</li>
+<li>Led a three-engineer Kotlin/JS team, defining product strategy, technical goals, and development priorities. Presented the project&rsquo;s evolution and future direction in a <a href="https://www.youtube.com/watch?v=oNdxQohr2jY">talk</a>.</li>
+<li>Served as the primary point of contact for Kotlin/JS users and industry partners, gathering feedback and aligning development with ecosystem needs.</li>
+<li>Modernized Kotlin/JS compilation to leverage modern ECMAScript features, including modules, classes, and generators; introduced file-to-file and incremental compilation; and integrated modern tooling such as <a href="https://swc.rs">SWC</a>.</li>
+<li>Redesigned Kotlin/JS interoperability, adding support for collections, coroutines, interfaces, and type-safe JSO.</li>
+<li>Designed and implemented Kotlin/Wasm debugging support, including source maps, DWARF generation, and custom debug information formatting for IntelliJ IDEA and browser DevTools. Presented this work in a <a href="https://www.youtube.com/watch?v=JZExHNWRfHI">talk</a>.</li>
+<li>Integrated emerging WebAssembly features into the Kotlin compiler, including <a href="https://github.com/WebAssembly/exception-handling">WebAssembly Exception Handling</a>.</li>
+<li>Represented JetBrains in TC39 and advised the WebStorm team on ECMAScript evolution.</li>
 </ul>
-<h3><span>Senior Software Engineer/Consultant, <a href="https://auth0.com/">Auth0</a></span> <span>Feb 2021 &ndash; Aug 2021</span></h3>
+<h3>Senior Software Engineer / Consultant, <a href="https://auth0.com/">Auth0</a> | Feb 2021 – Aug 2021</h3>
+<p><em>Stack: TypeScript, Node.js</em></p>
 <ul>
-<li>Reworked the tests codebase with custom code mods that reduced tests execution time by 15%.</li>
-<li>Designed and implemented Makefile linting process to keep the same API for all inner projects.</li>
-<li>Designed and implemented isolated integration tests for CLI which works with Docker and Keychain.</li>
-<li>Implemented engineering RFCs and proposals pipeline.</li>
-<li>60% of tasks for the period were completed on my own.</li>
+<li>Refactored the test codebase using custom codemods, reducing test execution time by 15%.</li>
+<li>Designed and implemented a Makefile-based linting process to ensure a consistent API across internal projects.</li>
+<li>Designed and implemented isolated CLI integration tests using Docker and the system Keychain.</li>
+<li>Established a workflow for managing engineering RFCs and proposals.</li>
 </ul>
-<h3><span>Senior Software Engineer, <a href="https://www.wrike.com/">Wrike</a></span> <span>Aug 2019 &ndash; Jun 2020</span></h3>
+<h3>Senior Software Engineer, <a href="https://www.wrike.com/">Wrike</a> | Aug 2019 – Jun 2020</h3>
+<p><em>Stack: TypeScript, Dart</em></p>
 <ul>
-<li>Designed and implemented a development analytic process from scratch.</li>
-<li>Built an analysis platform with an &ldquo;analysis as a code&rdquo; approach.</li>
-<li>Built code editor extensions for fast code team-owner searching.</li>
-<li>Built a CI/CD webhooks for notifications and MR auto-assign of responsible for the project part people.</li>
-<li>Researched and redesigned API calls to reduce time to the interaction of Wrike web client at 30%.</li>
-</ul>
-<h3><span>Software Engineer, <a href="https://hy.dev/">Hell Yeah LLC</a></span> <span>Feb 2019 &ndash; Aug 2019</span></h3>
-<ul>
-<li>Built cross-platform zero-dependency DSA schemas implementations (ed25519, secp256k1, bls12-381).</li>
-<li>Built a cross-platform zero-dependency implementations hash function (ripemd160).</li>
-<li>Reduced the size of the <a href="https://github.com/paulmillr/chokidar">chokidar</a> package by 17x times.</li>
-<li>Boosted the performance at 200% for <a href="https://github.com/paulmillr/readdirp">readdirp</a> and <a href="https://github.com/paulmillr/chokidar">chokidar</a> with a stream with a backpressure pattern.</li>
-<li>Reduced the RAM usage at 30% for <a href="https://github.com/paulmillr/readdirp">readdirp</a> and <a href="https://github.com/paulmillr/chokidar">chokidar</a> with a stream pattern and microtask usage.</li>
+<li>Designed and implemented an engineering analytics process from scratch.</li>
+<li>Developed code editor extensions to quickly identify code owners and team ownership.</li>
+<li>Built CI/CD webhooks to notify project stakeholders and automatically assign merge requests (MRs) to the relevant code owners.</li>
+<li>Researched and redesigned API calls, reducing user interaction time in the Wrike web client by 30%.</li>
 </ul>
 <h2>Education</h2>
-<h3><span>National Technical University &ldquo;Kharkiv Polytechnic Institute&rdquo;</span> <span>2015 &ndash; 2021</span></h3>
+<h3>National Technical University &ldquo;Kharkiv Polytechnic Institute&rdquo; | 2015–2021</h3>
 <ul>
-<li>B.Sc in Computer Engineering, June 2019. GPA: 3.0 (ECTS: 86/100).</li>
-<li>Thesis topic: &ldquo;Implementation of a strong type system in AOT for dynamically typed programming languages&rdquo;.</li>
-<li>M.Sc in System Programming, June 2021. GPA: 3.0 (ECTS: 84/100)</li>
-<li>Thesis topic: &ldquo;Research of Iterators implementation methods for polyglot virtual machines&rdquo;.</li>
+<li><strong>B.Sc. in Computer Engineering</strong>, June 2019. GPA: 3.0 (ECTS: 86/100). <strong>Thesis:</strong> &ldquo;Implementation of a Strong Type System in AOT Compilation for Dynamically Typed Programming Languages.&rdquo;</li>
+<li><strong>M.Sc. in System Programming</strong>, June 2021. GPA: 3.0 (ECTS: 84/100). <strong>Thesis:</strong> &ldquo;Research on Iterator Implementation Methods for Polyglot Virtual Machines.&rdquo;</li>
 </ul>
-<h2>Technical Experience</h2>
+<h2>Open Source &amp; Community</h2>
 <h3>Projects</h3>
 <ul>
-<li><b><a href="https://github.com/JSMonk/hegel">Hegel</a></b>. A static type checker for JavaScript with Hindley-Milner type inference and a sound type system.</li>
-<li><b>Noble Project</b>. Pack of libraries: <a href="https://github.com/paulmillr/noble-ripemd160">ripemd160</a> hash function and <a href="https://github.com/paulmillr/noble-secp256k1">secp256k1</a>, <a href="https://github.com/paulmillr/noble-ed25519">ed25519</a>, <a href="https://github.com/paulmillr/noble-bls12-381">bls12-381</a> DSA schemas. </li>
-<li><b><a href="https://github.com/JSMonk/sweet-monads">Sweet Monads</a></b>. Zero-dependency monads for TypeScript.</li>
-<li><b><a href="https://github.com/nestjs/schematics/pull/119">Schematics TS2GQL</a></b>. A compiler from TypeScript to GraphQL Schema Language for the <a href="https://github.com/nestjs">NestJS</a> project.</li>
+<li><strong><a href="https://github.com/JSMonk/hegel">Hegel</a>:</strong> A static type checker for JavaScript featuring Hindley–Milner type inference and a sound type system.</li>
+<li><strong>Noble cryptographic libraries:</strong> Libraries supporting <a href="https://github.com/paulmillr/noble-ripemd160">RIPEMD-160</a>, <a href="https://github.com/paulmillr/noble-secp256k1">secp256k1</a>, <a href="https://github.com/paulmillr/noble-ed25519">Ed25519</a>, and <a href="https://github.com/paulmillr/noble-bls12-381">BLS12-381</a>.</li>
+<li><strong><a href="https://github.com/JSMonk/sweet-monads">Sweet Monads</a>:</strong> Zero-dependency monads for TypeScript.</li>
 </ul>
-<h3>Additional Experience</h3>
+<h3>Standards &amp; Community Engagement</h3>
 <ul>
-<li><b>TC39 Invited Expert (since 2023):</b> work on improvements to the <a href="https://tc39.es/source-map-spec/">Source Map Specification</a>.</li>
-<li><b>Instructor (since 2017):</b> teach students with <a href="http://javascript.ninja/">JavaScript.Ninja Project</a>.</li>
-<li><b>Technical Podcaster (since 2019):</b> do the <a href="https://underjs.ru/">UnderJS</a> podcast about compilers and engines for languages.</li>
-<li><b>Technical Conference co-organizer (from 2019 to 2021):</b> co-organize the <a href="https://holyjs.ru/">HolyJS</a> conference.</li>
-</ul>
-<h3>Languages and Technologies</h3>
-<ul>
-<li><b>Primary:</b> JavaScript, TypeScript, Kotlin/Java, SQL.</li>
-<li><b>Secondary:</b> Dart, Python, Ruby/Crystal.</li>
-<li><b>Basic Knowledge:</b> C++, Haskell, Rust, OCaml, GoLang, Elixir.</li>
+<li><strong>TC39 Invited Expert (since 2023):</strong> Contributed to the <a href="https://tc39.es/source-map-spec/">Source Map Specification</a>, including work on the <a href="https://github.com/tc39/ecma426/blob/main/proposals/scopes.md">Scopes proposal</a>.</li>
+<li><strong>Google Summer of Code Mentor (2024):</strong> Mentored and coordinated development of <a href="https://github.com/Kotlin/Storytale">Kotlin Storytale</a> as part of Google Summer of Code 2024.</li>
+<li><strong>Podcast Host (2019–2021):</strong> Hosted <a href="https://underjs.ru/">UnderJS</a>, a podcast focused on compilers and language engines.</li>
+<li><strong>Conference Co-organizer (2019–2021):</strong> Co-organized the <a href="https://holyjs.ru/">HolyJS</a> conference.</li>
+<li><strong>Instructor (2017–2021):</strong> Taught students through the <a href="http://javascript.ninja/">JavaScript.Ninja</a> project.</li>
 </ul></div>
 </body>
 </html>

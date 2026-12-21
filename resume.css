@@ -14,34 +14,45 @@ body {
     box-shadow: 2px 2px 4px #AAAAAA;
     -webkit-box-shadow: 2px 2px 4px #AAAAAA;
 }
+ul.horizontal-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    list-style: none;
+    padding: 0;
+}
+ul.horizontal-list li {
+    margin: 0;
+}
 h1 {
     text-transform: uppercase;
     text-align: center;
-    font-size: 200%;
+    font-size: 160%;
     margin: 0;
     padding: 0;
 }
 h2 {
     border-bottom: 1px solid #000000;
     text-transform: uppercase;
-    font-size: 130%;
-    margin: 0.9em 0 0 0;
+    font-size: 115%;
+    margin: 0.7em 0 0 0;
     padding: 0;
 }
 h3 {
-    font-size: 100%;
-    margin: 0.7em 0 0.3em 0;
+    font-size: 90%;
+    margin: 0.6em 0 0.3em 0;
     padding: 0;
     display: flex;
     justify-content: space-between;
 }
 p {
-    margin: 0 0 0.5em 0;
+    margin: 0;
     padding: 0;
-    }
+}
 ul {
     padding: 0;
-    margin: 0 1.5em;
+    margin: 0 1.4em;
     }
 /* ul immediately after h1 = contact list */
 h1 + ul {
@@ -62,7 +73,7 @@ h1 + ul > li:last-child:after {
 }
 /* p immediately after contact list = summary */
 h1 + ul + p {
-    margin: 1em 0;
+    margin: 0.7em 0 0 0;
 }
 @media print {
     body {
