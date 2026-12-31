@@ -50,7 +50,7 @@ Software engineer with 10+ years of experience across full-stack applications, d
 
 - Reduced [chokidar](https://github.com/paulmillr/chokidar)’s package size by a factor of 17.
 - Improved [readdirp](https://github.com/paulmillr/readdirp) and [chokidar](https://github.com/paulmillr/chokidar) performance by 200% and cut RAM use by 30% with stream backpressure.
-- Wrote the first versions of Noble’s [RIPEMD-160](https://github.com/paulmillr/noble-ripemd160), [secp256k1](https://github.com/paulmillr/noble-secp256k1), [Ed25519](https://github.com/paulmillr/noble-ed25519) and [BLS12-381](https://github.com/paulmillr/noble-bls12-381) libraries.
+- Wrote the first versions of Noble’s [RIPEMD-160](https://github.com/paulmillr/noble-hashes/blob/main/src/legacy.ts), [secp256k1](https://github.com/paulmillr/noble-secp256k1), [Ed25519](https://github.com/paulmillr/noble-ed25519) and [BLS12-381](https://github.com/paulmillr/noble-curves/blob/main/src/bls12-381.ts) libraries.
 
 ### WookieeLabs / JavaScript Developer *Dec 2017 - Feb 2019*
 
@@ -66,11 +66,11 @@ Software engineer with 10+ years of experience across full-stack applications, d
 
 ## STANDARDS AND COMMUNITY
 
-- **[TC39](https://tc39.es/)** Invited Expert, then JetBrains Delegate. Worked on the [source map spec](https://tc39.es/source-map-spec/) and [Scopes](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md). Jul 2023 - Present
+- **[TC39](https://tc39.es/)** Invited Expert, then JetBrains Delegate. Worked on the [source map spec](https://tc39.es/source-map/) and [Scopes](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md). Jul 2023 - Present
 - **[Google Summer of Code](https://summerofcode.withgoogle.com/archive/2024/projects/ukbrVzY3)** Mentored a contributor developing [Kotlin Storytale](https://github.com/Kotlin/Storytale). 2024
 - **[UnderJS](https://underjs.ru/)** Hosted a JavaScript and web podcast on engines, framework internals and open source. 2019 - 2021
 - **[HolyJS](https://holyjs.ru/)** Co-organized the JavaScript conference and served on its program committee. 2019 - 2021
-- **[JavaScript.Ninja](http://javascript.ninja/)** Taught introductory and advanced courses in JavaScript, Node.js and React. 2017 - 2021
+- **[JavaScript.Ninja](https://javascript.ninja/)** Taught introductory and advanced courses in JavaScript, Node.js and React. 2017 - 2021
 
 ## EDUCATION
 

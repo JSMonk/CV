@@ -572,7 +572,7 @@ endobj
 <</Type/Annot/Subtype/Link/Rect[161.97273 308.19458 200.00552 319.3034]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/chokidar)>>/F 4/StructParent 14/Contents(https://github.com/paulmillr/chokidar)>>
 endobj
 191 0 obj
-<</Type/Annot/Subtype/Link/Rect[211.44293 295.7198 267.14594 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-ripemd160)>>/F 4/StructParent 15/Contents(https://github.com/paulmillr/noble-ripemd160)>>
+<</Type/Annot/Subtype/Link/Rect[211.44293 295.7198 267.14594 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-hashes/blob/main/src/legacy.ts)>>/F 4/StructParent 15/Contents(https://github.com/paulmillr/noble-hashes/blob/main/src/legacy.ts)>>
 endobj
 192 0 obj
 <</Type/Annot/Subtype/Link/Rect[272.12793 295.7198 316.25574 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-secp256k1)>>/F 4/StructParent 16/Contents(https://github.com/paulmillr/noble-secp256k1)>>
@@ -581,7 +581,7 @@ endobj
 <</Type/Annot/Subtype/Link/Rect[321.23773 295.7198 357.15054 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-ed25519)>>/F 4/StructParent 17/Contents(https://github.com/paulmillr/noble-ed25519)>>
 endobj
 194 0 obj
-<</Type/Annot/Subtype/Link/Rect[378.40353 295.7198 423.60193 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-bls12-381)>>/F 4/StructParent 18/Contents(https://github.com/paulmillr/noble-bls12-381)>>
+<</Type/Annot/Subtype/Link/Rect[378.40353 295.7198 423.60193 306.82855]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/paulmillr/noble-curves/blob/main/src/bls12-381.ts)>>/F 4/StructParent 18/Contents(https://github.com/paulmillr/noble-curves/blob/main/src/bls12-381.ts)>>
 endobj
 195 0 obj
 <</Type/Annot/Subtype/Link/Rect[45.354332 210.82788 73.34893 221.79889]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/JSMonk/hegel)>>/F 4/StructParent 19/Contents(https://github.com/JSMonk/hegel)>>
@@ -593,7 +593,7 @@ endobj
 <</Type/Annot/Subtype/Link/Rect[45.354332 164.28326 70.59293 175.25427]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://tc39.es/)>>/F 4/StructParent 21/Contents(https://tc39.es/)>>
 endobj
 198 0 obj
-<</Type/Annot/Subtype/Link/Rect[317.01132 164.28326 388.32812 175.39209]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://tc39.es/source-map-spec/)>>/F 4/StructParent 22/Contents(https://tc39.es/source-map-spec/)>>
+<</Type/Annot/Subtype/Link/Rect[317.01132 164.28326 388.32812 175.39209]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://tc39.es/source-map/)>>/F 4/StructParent 22/Contents(https://tc39.es/source-map/)>>
 endobj
 199 0 obj
 <</Type/Annot/Subtype/Link/Rect[409.58112 164.28326 439.04913 175.39209]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/tc39/ecma426/blob/main/proposals/scopes.md)>>/F 4/StructParent 23/Contents(https://github.com/tc39/ecma426/blob/main/proposals/scopes.md)>>
@@ -611,7 +611,7 @@ endobj
 <</Type/Annot/Subtype/Link/Rect[45.354332 131.35889 78.51113 142.3299]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://holyjs.ru/)>>/F 4/StructParent 27/Contents(https://holyjs.ru/)>>
 endobj
 204 0 obj
-<</Type/Annot/Subtype/Link/Rect[45.354332 120.384094 122.76613 131.3551]/Border[0 0 0]/A<</Type/Action/S/URI/URI(http://javascript.ninja/)>>/F 4/StructParent 28/Contents(http://javascript.ninja/)>>
+<</Type/Annot/Subtype/Link/Rect[45.354332 120.384094 122.76613 131.3551]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://javascript.ninja/)>>/F 4/StructParent 28/Contents(https://javascript.ninja/)>>
 endobj
 205 0 obj
 [/ICCBased 227 0 R]
@@ -845,12 +845,12 @@ xú}êøKq∆?◊UñX94%MQKSÅÜN¯#‘¶Û¸Q†v›˜BöÀ°©hàFk	¢Ÿ∆˙Ç†!
 endstream
 endobj
 228 0 obj
-<</Creator(Typst 0.15.1)/ModDate(D:20261231154510Z)/CreationDate(D:20261231154510Z)>>
+<</Creator(Typst 0.15.1)/ModDate(D:20261231160514Z)/CreationDate(D:20261231160514Z)>>
 endobj
 229 0 obj
 <</Length 996/Type/Metadata/Subtype/XML>>
 stream
-<?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-31T15:45:10+00:00</xmp:ModifyDate><xmp:CreateDate>2026-12-31T15:45:10+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>J9RrjaRtSXtH322JJXc1BQ==</xmpMM:InstanceID><xmpMM:DocumentID>J9RrjaRtSXtH322JJXc1BQ==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+<?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-31T16:05:14+00:00</xmp:ModifyDate><xmp:CreateDate>2026-12-31T16:05:14+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>ivIk+mo99fP34XUMA2WmRw==</xmpMM:InstanceID><xmpMM:DocumentID>ivIk+mo99fP34XUMA2WmRw==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
 endstream
 endobj
 230 0 obj
@@ -1050,47 +1050,47 @@ xref
 0000022712 00000 n
 0000022952 00000 n
 0000023192 00000 n
-0000023446 00000 n
-0000023700 00000 n
-0000023950 00000 n
-0000024204 00000 n
-0000024432 00000 n
-0000024674 00000 n
-0000024872 00000 n
-0000025103 00000 n
-0000025392 00000 n
-0000025691 00000 n
-0000025927 00000 n
-0000026131 00000 n
-0000026332 00000 n
-0000026547 00000 n
-0000026584 00000 n
-0000026707 00000 n
-0000026864 00000 n
-0000027644 00000 n
-0000027861 00000 n
-0000028021 00000 n
-0000028873 00000 n
-0000029091 00000 n
-0000029250 00000 n
-0000029885 00000 n
-0000030105 00000 n
-0000030481 00000 n
-0000030561 00000 n
-0000031277 00000 n
-0000038459 00000 n
-0000038539 00000 n
-0000039284 00000 n
-0000047352 00000 n
-0000047432 00000 n
-0000048077 00000 n
-0000054723 00000 n
-0000062405 00000 n
-0000062812 00000 n
-0000062915 00000 n
-0000063988 00000 n
+0000023488 00000 n
+0000023742 00000 n
+0000023992 00000 n
+0000024294 00000 n
+0000024522 00000 n
+0000024764 00000 n
+0000024962 00000 n
+0000025183 00000 n
+0000025472 00000 n
+0000025771 00000 n
+0000026007 00000 n
+0000026211 00000 n
+0000026412 00000 n
+0000026629 00000 n
+0000026666 00000 n
+0000026789 00000 n
+0000026946 00000 n
+0000027726 00000 n
+0000027943 00000 n
+0000028103 00000 n
+0000028955 00000 n
+0000029173 00000 n
+0000029332 00000 n
+0000029967 00000 n
+0000030187 00000 n
+0000030563 00000 n
+0000030643 00000 n
+0000031359 00000 n
+0000038541 00000 n
+0000038621 00000 n
+0000039366 00000 n
+0000047434 00000 n
+0000047514 00000 n
+0000048159 00000 n
+0000054805 00000 n
+0000062487 00000 n
+0000062894 00000 n
+0000062997 00000 n
+0000064070 00000 n
 trailer
-<</Size 231/Root 230 0 R/Info 228 0 R/ID[(J9RrjaRtSXtH322JJXc1BQ==)(J9RrjaRtSXtH322JJXc1BQ==)]>>
+<</Size 231/Root 230 0 R/Info 228 0 R/ID[(ivIk+mo99fP34XUMA2WmRw==)(ivIk+mo99fP34XUMA2WmRw==)]>>
 startxref
-64158
+64240
 %%EOF
