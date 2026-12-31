@@ -1,65 +1,85 @@
-# Artem Kobzar
+# ARTEM KOBZAR
 
-<ul class="horizontal-list">
-    <li>Amsterdam, The Netherlands</li>
-    <li><a href="mailto:a.kobzar.nlt@gmail.com">a.kobzar.nlt@gmail.com</a></li>
-    <li><a href="https://github.com/JSMonk">GitHub</a></li>
-    <li><a href="https://www.linkedin.com/in/artem-kobzar-b63576153/">LinkedIn</a></li>
-</ul>
+Amsterdam, Netherlands • [a.kobzar.nlt@gmail.com](mailto:a.kobzar.nlt@gmail.com)
 
-Software engineer with 10+ years of experience building software, from full-stack applications and platforms to developer tools, compilers, and programming language infrastructure. Experienced in technical leadership, product strategy, open standards development, and building developer communities.
+[https://github.com/JSMonk](https://github.com/JSMonk) • [https://www.linkedin.com/in/artem-kobzar-b63576153/](https://www.linkedin.com/in/artem-kobzar-b63576153/)
 
-## Recent Employment
+Software engineer with 10+ years of experience across full-stack applications, developer tools, compilers and programming language infrastructure. Background in technical leadership, product strategy, open standards development and building developer communities.
 
-### Team Lead / Senior Software Engineer, [JetBrains](https://www.jetbrains.com/) | Aug 2021 – Present
+## PROGRAMMING LANGUAGES
 
-*Stack: Kotlin, Java, JavaScript/TypeScript, WebAssembly*
+**Primary** JavaScript, TypeScript, Kotlin • **Also used** Java, Dart, C#, Python, C, C++, Rust
 
-- Led a three-engineer Kotlin/JS team, defining product strategy, technical goals, and development priorities. Presented the project's evolution and future direction in a [talk](https://www.youtube.com/watch?v=oNdxQohr2jY).
-- Served as the primary point of contact for Kotlin/JS users and industry partners, gathering feedback and aligning development with ecosystem needs.
-- Modernized Kotlin/JS compilation to leverage modern ECMAScript features, including modules, classes, and generators; introduced file-to-file and incremental compilation; and integrated modern tooling such as [SWC](https://swc.rs).
-- Redesigned Kotlin/JS interoperability, adding support for collections, coroutines, interfaces, and type-safe JSO.
-- Designed and implemented Kotlin/Wasm debugging support, including source maps, DWARF generation, and custom debug information formatting for IntelliJ IDEA and browser DevTools. Presented this work in a [talk](https://www.youtube.com/watch?v=JZExHNWRfHI).
-- Integrated emerging WebAssembly features into the Kotlin compiler, including [WebAssembly Exception Handling](https://github.com/WebAssembly/exception-handling).
-- Represented JetBrains in TC39 and advised the WebStorm team on ECMAScript evolution.
+## PROFESSIONAL EXPERIENCE
 
-### Senior Software Engineer / Consultant, [Auth0](https://auth0.com/) | Feb 2021 – Aug 2021
+### JetBrains / Team Lead & Senior Compiler Engineer *Aug 2021 - Present*
 
-*Stack: TypeScript, Node.js*
+*Kotlin, Java, JavaScript, TypeScript, WebAssembly*
 
-- Refactored the test codebase using custom codemods, reducing test execution time by 15%.
-- Designed and implemented a Makefile-based linting process to ensure a consistent API across internal projects.
-- Designed and implemented isolated CLI integration tests using Docker and the system Keychain.
-- Established a workflow for managing engineering RFCs and proposals.
+**Team Lead since Jan 2025**
 
-### Senior Software Engineer, [Wrike](https://www.wrike.com/) | Aug 2019 – Jun 2020
+- Led a three-engineer Kotlin/JS team and defined its product strategy and technical goals. Presented the story at [KotlinConf 2026](https://www.youtube.com/watch?v=oNdxQohr2jY).
+- Established direct feedback channels with enterprise users, library authors and the Kotlin community. Used their feedback to revise the roadmap and set development priorities.
+- Modernized Kotlin/JS output with ECMAScript modules, classes and generators. Introduced file-to-file and incremental compilation, and integrated [SWC](https://swc.rs) into the toolchain.
+- Redesigned Kotlin/JS interoperability to support features such as coroutines, interfaces and collections.
+- Built Kotlin/Wasm debugging for IntelliJ IDEA and browser DevTools with source maps, [DWARF generation](https://github.com/JetBrains/kotlin/commit/1c1b3803af9810395c1024dd26c436d5427c4d98) and [custom object formatters](https://github.com/JetBrains/kotlin/commit/7e8b9e560a8e734729ddbde4bc412d741a19752d). Added [Wasm ignore-list support](https://github.com/v8/v8/commit/fd4ec8e144e16901981753c41144c84460c4e9aa) to V8. Presented the work at [WasmCon 2024](https://www.youtube.com/watch?v=JZExHNWRfHI).
+- Designed [webMain](https://kotlinlang.org/docs/whatsnew2220.html#shared-source-set-for-js-and-wasmjs-targets) so libraries can share code across JS and Wasm and Compose Multiplatform apps can compile to both targets, with a JS fallback for browsers lacking Wasm features.
+- Integrated emerging WebAssembly features into the Kotlin compiler, including [exception handling](https://github.com/WebAssembly/exception-handling).
+- Advised the WebStorm team on how ECMAScript proposals could affect IDE features and usability.
 
-*Stack: TypeScript, Dart*
+### Auth0 / Senior Software Engineer, Consultant *Feb 2021 - Aug 2021*
 
-- Designed and implemented an engineering analytics process from scratch.
-- Developed code editor extensions to quickly identify code owners and team ownership.
-- Built CI/CD webhooks to notify project stakeholders and automatically assign merge requests (MRs) to the relevant code owners.
-- Researched and redesigned API calls, reducing user interaction time in the Wrike web client by 30%.
+*TypeScript, Node.js, Docker*
 
-## Education
+- Refactored the test suite with custom codemods, cutting execution time by 15%.
+- Built isolated CLI integration tests using Docker and the system keychain.
+- Created a Makefile-based linter to keep build commands consistent across internal projects.
+- Introduced an RFC process for proposing and reviewing engineering changes.
 
-### National Technical University "Kharkiv Polytechnic Institute" | 2015–2021
+### Wrike / Senior Software Engineer *Aug 2019 - Jun 2020*
 
-- **B.Sc. in Computer Engineering**, June 2019. GPA: 3.0 (ECTS: 86/100). **Thesis:** "Implementation of a Strong Type System in AOT Compilation for Dynamically Typed Programming Languages."
-- **M.Sc. in System Programming**, June 2021. GPA: 3.0 (ECTS: 84/100). **Thesis:** "Research on Iterator Implementation Methods for Polyglot Virtual Machines."
+*TypeScript, Dart, Angular*
 
-## Open Source & Community
+- Redesigned API calls to reduce time to interaction in the web client by 30%.
+- Built an extensible CI analytics platform using GraphQL to define analyses.
+- Co-developed a system to show code owners in VS Code and automatically assign merge requests in CI.
 
-### Projects
+### Hell Yeah LLC / Software Engineer *Feb 2019 - Aug 2019*
 
-- **[Hegel](https://github.com/JSMonk/hegel):** A static type checker for JavaScript featuring Hindley–Milner type inference and a sound type system.
-- **Noble cryptographic libraries:** Libraries supporting [RIPEMD-160](https://github.com/paulmillr/noble-ripemd160), [secp256k1](https://github.com/paulmillr/noble-secp256k1), [Ed25519](https://github.com/paulmillr/noble-ed25519), and [BLS12-381](https://github.com/paulmillr/noble-bls12-381).
-- **[Sweet Monads](https://github.com/JSMonk/sweet-monads):** Zero-dependency monads for TypeScript.
+*JavaScript, Node.js, NestJS, React, AWS, DynamoDB*
 
-### Standards & Community Engagement
+- Reduced [chokidar](https://github.com/paulmillr/chokidar)’s package size by a factor of 17.
+- Improved [readdirp](https://github.com/paulmillr/readdirp) and [chokidar](https://github.com/paulmillr/chokidar) performance by 200% and cut RAM use by 30% with stream backpressure.
+- Wrote the first versions of Noble’s [RIPEMD-160](https://github.com/paulmillr/noble-ripemd160), [secp256k1](https://github.com/paulmillr/noble-secp256k1), [Ed25519](https://github.com/paulmillr/noble-ed25519) and [BLS12-381](https://github.com/paulmillr/noble-bls12-381) libraries.
 
-- **TC39 Invited Expert (since 2023):** Contributed to the [Source Map Specification](https://tc39.es/source-map-spec/), including work on the [Scopes proposal](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md).
-- **Google Summer of Code Mentor (2024):** Mentored and coordinated development of [Kotlin Storytale](https://github.com/Kotlin/Storytale) as part of Google Summer of Code 2024.
-- **Podcast Host (2019–2021):** Hosted [UnderJS](https://underjs.ru/), a podcast focused on compilers and language engines.
-- **Conference Co-organizer (2019–2021):** Co-organized the [HolyJS](https://holyjs.ru/) conference.
-- **Instructor (2017–2021):** Taught students through the [JavaScript.Ninja](http://javascript.ninja/) project.
+### WookieeLabs / JavaScript Developer *Dec 2017 - Feb 2019*
+
+*JavaScript, Node.js (Koa, Express), Vue.js, React, React Native, PostgreSQL, CouchDB, MongoDB*
+
+- Developed a declarative React Native animation module for doc.ai.
+- Built NextLead’s page builder and cut end-to-end test execution time by 50%.
+
+## OPEN SOURCE
+
+- **[Hegel](https://github.com/JSMonk/hegel)** Created a static type checker for JavaScript with Hindley–Milner type inference.
+- **[Sweet Monads](https://github.com/JSMonk/sweet-monads)** Built a zero-dependency TypeScript library for functional programming and lazy iteration.
+
+## STANDARDS AND COMMUNITY
+
+- **[TC39](https://tc39.es/)** Invited Expert, then JetBrains Delegate. Worked on the [source map spec](https://tc39.es/source-map-spec/) and [Scopes](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md). Jul 2023 - Present
+- **[Google Summer of Code](https://summerofcode.withgoogle.com/archive/2024/projects/ukbrVzY3)** Mentored a contributor developing [Kotlin Storytale](https://github.com/Kotlin/Storytale). 2024
+- **[UnderJS](https://underjs.ru/)** Hosted a JavaScript and web podcast on engines, framework internals and open source. 2019 - 2021
+- **[HolyJS](https://holyjs.ru/)** Co-organized the JavaScript conference and served on its program committee. 2019 - 2021
+- **[JavaScript.Ninja](http://javascript.ninja/)** Taught introductory and advanced courses in JavaScript, Node.js and React. 2017 - 2021
+
+## EDUCATION
+
+### National Technical University “Kharkiv Polytechnic Institute”
+
+### Master’s in Computer Engineering *2019 - May 2021*
+
+Thesis: Implementing iterator helpers for polyglot virtual machines with GraalJS and Truffle.
+
+### Bachelor’s in Computer Engineering *2015 - Jun 2019*
+
+Bachelor’s project: Built a static type checker for ahead-of-time compilation of JavaScript.
